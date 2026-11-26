@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kế hoạch TOEIC</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#f2f5f7;--card:#fff;--ink:#16232b;--mute:#5b6b75;--line:#d5dee3;--acc:#0b6b8a;--ok:#1d7a4c;--okbg:#e3f3ea;--warn:#a4501b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a20;--card:#17262e;--ink:#e6eef2;--mute:#9db0ba;--line:#2a3d47;--acc:#59b8d6;--ok:#6bd09a;--okbg:#18372a;--warn:#e6a06c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1a20;--card:#17262e;--ink:#e6eef2;--mute:#9db0ba;--line:#2a3d47;--acc:#59b8d6;--ok:#6bd09a;--okbg:#18372a;--warn:#e6a06c;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+h1{font-size:1.45rem;margin:8px 0 2px}
+.sub{color:var(--mute);font-size:.9rem;margin:0 0 14px}
+nav{display:flex;gap:6px;overflow-x:auto;margin-bottom:14px}
+nav button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:8px;font:inherit;font-size:.92rem}
+nav button[aria-selected="true"]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.tab{display:none}.tab.on{display:block}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:10px}
+summary{cursor:pointer;padding:12px 14px;font-weight:600}
+.wk>summary{font-size:1.02rem}
+.day{border-top:1px solid var(--line);padding:12px 14px}
+.day h3{margin:0 0 6px;font-size:1rem}
+.day.rest{color:var(--mute)}
+.step{display:flex;gap:10px;align-items:flex-start;padding:7px 0}
+.step input{width:22px;height:22px;margin-top:3px;flex:none}
+.step.done .t{text-decoration:line-through;color:var(--mute)}
+.m{display:block;color:var(--mute);font-size:.84rem}
+.out{margin:8px 0 2px;padding:8px 10px;background:var(--okbg);border-radius:8px;font-size:.9rem}
+.tot{font-size:.88rem;color:var(--acc);margin-top:6px;font-weight:600}
+.note{font-size:.84rem;color:var(--warn)}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+.sc{overflow-x:auto}
+td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+.card{padding:0 14px 12px}
+.card p{margin:6px 0}
+.en{font-style:italic}
+.empty{padding:18px;color:var(--mute);background:var(--card);border:1px dashed var(--line);border-radius:10px}
+</style>
+</head>
+<body>
+<main>
+<h1>Kế hoạch TOEIC L&amp;R</h1>
+<p class="sub" id="sub"></p>
+<nav role="tablist" id="nav"></nav>
+<section class="tab on" id="t-plan"></section>
+<section class="tab" id="t-gram"><div class="empty">Chưa có chủ điểm nào. Sau mỗi buổi ngữ pháp mới, tôi sẽ thêm một thẻ vào đây (tiếng Việt, ví dụ có dịch, bẫy TOEIC, câu bạn từng làm sai).</div></section>
+<section class="tab" id="t-str">
+<details><summary>Part 1 – Tranh tả người và vật</summary><div class="card">
+<p>Chiến thuật: nhìn ảnh trước, đoán 2 động từ có thể xuất hiện; nghe động từ chính và chủ ngữ, loại phương án sai thì, sai chủ ngữ hoặc mô tả vật không có trong ảnh.</p>
+<p class="en">A woman is watering the plants.</p><p>Một người phụ nữ đang tưới cây.</p>
+<p class="note">Bẫy từ bài C1-T1 (3/6): tranh tả vật 0/1, tranh cả người và vật 1/3.</p></div></details>
+<details><summary>Part 2 – Hỏi đáp</summary><div class="card">
+<p>Chiến thuật: bắt từ để hỏi (Who, When, How…) ngay đầu câu và ghi nhớ. Câu hỏi WH không trả lời bằng Yes/No. Cẩn thận đáp án có từ phát âm giống câu hỏi.</p>
+<p class="en">“When is the report due?” “By Friday afternoon.”</p><p>“Khi nào báo cáo đến hạn?” “Trước chiều thứ Sáu.”</p>
+<p class="note">Bẫy từ bài C1-T1 (12/25): WHEN 0/2, HOW 0/2, lựa chọn 0/3, Yes/No 1/4.</p></div></details>
+<details><summary>Part 3 – Hội thoại ngắn</summary><div class="card">
+<p>Chiến thuật: đọc 3 câu hỏi và phương án trước khi nghe; nghe theo thứ tự câu hỏi. Chú ý câu cuối của hội thoại, thường chứa yêu cầu hoặc hành động tiếp theo.</p>
+<p class="en">What does the man ask the woman to do?</p><p>Người đàn ông nhờ người phụ nữ làm gì?</p>
+<p class="note">Bẫy từ bài C1-T1 (13/39): chủ đề Order/delivery 1/9, Shopping/Service 4/12, câu hỏi chi tiết sai nhiều.</p></div></details>
+<details><summary>Part 4 – Bài nói ngắn</summary><div class="card">
+<p>Chiến thuật: đọc câu hỏi trước; xác định ai nói, nói với ai, mục đích, rồi hành động tiếp theo. Tin nhắn thoại: người gọi là ai, cần gì, muốn bạn làm gì.</p>
+<p class="en">Please call me back at your earliest convenience.</p><p>Vui lòng gọi lại cho tôi sớm nhất có thể.</p>
+<p class="note">Bẫy từ bài C1-T1 (8/30): Telephone message 2/9, Excerpt from a meeting 3/9, Advertisement 0/3.</p></div></details>
+<details><summary>Part 5 – Điền từ vào câu</summary><div class="card">
+<p>Chiến thuật: nhìn 4 phương án trước. Cùng gốc từ thì đọc 3–5 từ quanh chỗ trống (từ loại); khác từ hoặc liên từ thì đọc cả câu. Rút câu về bộ khung chủ ngữ, động từ, tân ngữ.</p>
+<p class="en">The company announced an increase in profits.</p><p>Công ty công bố mức tăng lợi nhuận.</p>
+<p>Quy tắc nhanh: sau mạo từ (a, an, the) cần danh từ; trạng từ bổ nghĩa cho động từ.</p>
+<p class="note">Bẫy từ bài C1-T1 (9/30): danh từ 0/4, trạng từ 0/4, đại từ 1/4.</p></div></details>
+<details><summary>Part 6 – Điền từ vào đoạn văn</summary><div class="card">
+<p>Chiến thuật: đọc cả đoạn, không chỉ một câu. Với câu chèn, tìm từ nối, đại từ hoặc danh từ nhắc lại ý ở câu trước và sau chỗ trống.</p>
+<p class="en">As a result, all orders will be shipped by Monday.</p><p>Do đó, mọi đơn hàng sẽ được gửi đi trước thứ Hai.</p>
+<p class="note">Bẫy từ bài C1-T1 (4/16): câu chèn 0/4, từ loại 0/3, dạng bài viết (Article) 1/8.</p></div></details>
+<details><summary>Part 7 – Đọc hiểu</summary><div class="card">
+<p>Chiến thuật: đọc câu hỏi trước, gạch từ khóa, quét bài tìm từ khóa đó; không đọc từng chữ. Câu NOT: loại từng phương án có trong bài. Câu chèn: tìm đại từ hoặc từ nối cần liên kết.</p>
+<p class="en">Which of the following is NOT mentioned in the email?</p><p>Điều nào sau đây KHÔNG được nhắc đến trong email?</p>
+<p class="note">Bẫy từ bài C1-T1 (9/54): tìm thông tin 2/22, email/letter 1/22, nhiều đoạn 5/25.</p></div></details>
+</section>
+<section class="tab" id="t-code"><div class="sc"><table>
+<tr><th>Mã</th><th>Mô tả</th></tr>
+<tr><td>C1-Tn / C2-Tn</td><td>Study4 TOEIC LR Collection 1 / 2, Test n</td></tr>
+<tr><td>C-P5-xx</td><td>Quiz 10 câu sau mỗi chủ điểm ngữ pháp, mục tiêu ≥ 8/10</td></tr>
+<tr><td>C-P5-loi</td><td>10 câu Part 5 mới theo bẫy trong sổ lỗi, mục tiêu ≥ 9/10</td></tr>
+<tr><td>C-P6</td><td>2 đoạn × 4 câu, 5 phút, mục tiêu ≥ 7/8</td></tr>
+<tr><td>C-P7-speed</td><td>10 câu Part 7 có đồng hồ, giới hạn giảm dần theo tuần</td></tr>
+<tr><td>Ôn lỗi cách quãng</td><td>Thứ 7: 10 câu đã sai khoảng 1 và 3 tuần trước</td></tr>
+<tr><td>Câu dài</td><td>5 câu 30–40 từ, làm từng câu: chủ ngữ, động từ, chỗ trống</td></tr>
+<tr><td>Luyện viết</td><td>10 câu sắp xếp từ, làm từng câu</td></tr>
+<tr><td>/dictation</td><td>Trang chép chính tả: nghe mù, chép, shadowing</td></tr>
+<tr><td>TSL</td><td>Bộ từ TOEIC 600–650 từ</td></tr>
+</table></div></section>
+</main>
+<script>
+var START=new Date(2026,10,30);
+var DSHIFT=0;
+var PRESET={};
+var ACT={};
+var EST={};
+var KEY="toeic-plan-v1";
+var NAMES=["Thứ 2","Thứ 3","Thứ 4","Thứ 5","Thứ 6","Thứ 7","Chủ nhật"];
+var L="Nghe: chép chính tả (/dictation) theo thứ tự đề Collection 2";
+var V="Từ vựng: học từ TSL";
+var A="Ôn Anki: thẻ đến hạn";
+var G="Ngữ pháp mới: 1 chủ điểm";
+var Q="Quiz C-P5-xx";
+var TPL=[
+{s:[[L,15],[V,15],[A,10]],o:"Nghe xong 1 đoạn chép chính tả; thêm 15 từ vào Anki"},
+{s:[[L,15],[G,15],[Q,10]],o:"C-P5-xx ≥ 8/10"},
+{s:[[L,15],[V,15],[A,10]],o:"Ôn hết thẻ Anki đến hạn"},
+{s:[[L,15],[G,15],[Q,10]],o:"C-P5-xx ≥ 8/10"},
+{s:[[L,15],[V+" (ôn)",10],["Câu dài hoặc Luyện viết",15]],o:"Luyện viết đúng ≥ 8/10 câu"},
+{s:[["Ôn lỗi cách quãng",15],[L,15],["Đọc nhanh Part 7 (C-P7-speed)",15]],o:"Ôn lỗi ≥ 8/10"},
+{s:[],o:""}];
+var MOCK={4:"C1-T2 (tham khảo 350–400)",8:"C1-T3 (tham khảo 430–480)",12:"C1-T4 (tham khảo 500–550)",16:"C1-T5 (tham khảo 550–600)",20:"C1-T6 (tham khảo 600+)"};
+var state={};
+try{state=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){state={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+function fmt(d){var x=new Date(d.getTime());return ("0"+x.getDate()).slice(-2)+"/"+("0"+(x.getMonth()+1)).slice(-2)+"/"+x.getFullYear()}
+function dateOf(i){var d=new Date(START.getTime());d.setDate(d.getDate()+i+DSHIFT);return d}
+function steps(i){var w=Math.floor(i/7)+1,t=TPL[i%7];
+ if(i%7===6&&MOCK[w])return{s:[["Thi thử "+MOCK[w]+": Listening",45],["Thi thử: Reading (nghỉ ≥ 1 giờ sau Listening)",75]],o:"Gửi điểm L/R và số câu đoán"};
+ return t}
+function isDone(k){return state[k]!==undefined?state[k]:!!(PRESET[k]&&PRESET[k].done)}
+function build(){
+ var h="",now=new Date(),cur=0,diff=Math.floor((now-dateOf(0))/864e5);
+ if(diff>0)cur=Math.min(19,Math.floor(diff/7));
+ for(var w=0;w<20;w++){
+  var inner="";
+  for(var j=0;j<7;j++){var i=w*7+j,d=steps(i),tot=0,body="";
+   if(!d.s.length){inner+='<div class="day rest"><h3>'+NAMES[j]+" "+fmt(dateOf(i))+"</h3>Nghỉ</div>";continue}
+   for(var k=0;k<d.s.length;k++){var key="d"+i+"-"+k,e=EST[key]!==undefined?EST[key]:d.s[k][1],a=ACT[key],dn=isDone(key);
+    if(a)tot+=a;
+    var note=PRESET[key]&&PRESET[key].note?'<span class="note">'+PRESET[key].note+"</span>":"";
+    body+='<label class="step'+(dn?" done":"")+'"><input type="checkbox" data-k="'+key+'"'+(dn?" checked":"")+'><span><span class="t">Bước '+(k+1)+": "+d.s[k][0]+'</span><span class="m">Dự kiến '+e+" phút · Thực tế "+(a!==undefined?a:"–")+" phút</span>"+note+"</span></label>"}
+   inner+='<div class="day"><h3>'+NAMES[j]+" "+fmt(dateOf(i))+"</h3>"+body+'<div class="out">Đầu ra: '+d.o+'</div><div class="tot" id="tot'+i+'">Tổng thực tế: '+tot+" phút</div></div>"}
+  h+='<details class="wk"'+(w===cur?" open":"")+"><summary>Tuần "+(w+1)+" · "+fmt(dateOf(w*7))+" – "+fmt(dateOf(w*7+6))+"</summary>"+inner+"</details>"}
+ document.getElementById("t-plan").innerHTML=h;
+ document.getElementById("sub").textContent="Bắt đầu "+fmt(dateOf(0))+" · mục tiêu khoảng 600 · tối thiểu 500 · tối 40 phút mỗi ngày"}
+document.getElementById("t-plan").addEventListener("change",function(ev){var c=ev.target;if(!c.dataset||!c.dataset.k)return;
+ state[c.dataset.k]=c.checked;save();c.closest(".step").classList.toggle("done",c.checked)});
+var tabs=[["plan","Kế hoạch"],["gram","Ngữ pháp"],["str","Chiến thuật"],["code","Mã bài"]];
+var nav=document.getElementById("nav");
+tabs.forEach(function(t,n){var b=document.createElement("button");b.textContent=t[1];b.setAttribute("role","tab");b.setAttribute("aria-selected",n===0?"true":"false");
+ b.onclick=function(){tabs.forEach(function(u){document.getElementById("t-"+u[0]).classList.toggle("on",u[0]===t[0])});
+  Array.prototype.forEach.call(nav.children,function(x){x.setAttribute("aria-selected",x===b?"true":"false")})};nav.appendChild(b)});
+build();
+</script>
+</body>
+</html>
